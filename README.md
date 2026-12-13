@@ -15,7 +15,7 @@ I’m a self-taught developer and hardware hobbyist from Germany who enjoys proj
 
 - **HMLabs Gaming** – Minecraft mods, plugins, modpacks and resource packs. · [Details](https://henrymeyer.de/projects/hmlabs-gaming/) · [Website](https://gaming.hmlabs.eu/)
 - **Akku-Craft** – Modular power-bank platform focused on hardware reliability and expandability. · [Details](https://henrymeyer.de/projects/akku-craft/) · [Website](https://akku-craft.eu/)
-- **Projekt Ansichtssache** – Tools for digital accessibility and a more inclusive web. · [Details](https://henrymeyer.de/projects/projekt-ansichtssache/) · [GitHub](https://github.com/Projekt-Ansichtssache)
+- **Projekt Ansichtssache** – Tools for digital accessibility and a more inclusive web. · [Details](https://henrymeyer.de/projects/projekt-ansichtssache/) · [GitHub](https://github.com/Projekt-Ansichtssache) · [Website](https://projekt-ansichtssache.vercel.app/)
 - **HMLabs** – Open-source projects across software, tools and Minecraft. · [Details](https://henrymeyer.de/projects/hmlabs/) · [Website](https://hmlabs.eu/)
 
 [All projects](https://henrymeyer.de/projects/)
